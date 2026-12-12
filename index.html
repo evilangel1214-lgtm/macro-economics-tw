@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>總體經濟儀表板｜台灣 × 美國</title>
+<meta name="description" content="台灣與美國主要總體經濟指標：GDP、CPI、政策利率、景氣燈號、市場動向與傳導鏈。數據快照 2026-12-12，標明來源。">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--card2:#1c2330;--line:#2a3342;--txt:#e6edf3;--mut:#9fb0c3;--acc:#4cc2ff;--grn:#3fb950;--red:#f85149;--yel:#d29922;--org:#db6d28}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65}
+.wrap{max-width:960px;margin:0 auto;padding:20px 16px 48px}
+header{padding:28px 0 8px}
+h1{font-size:1.7rem;letter-spacing:.02em}
+.sub{color:var(--mut);margin-top:6px;font-size:.95rem}
+.badge{display:inline-block;background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.8rem;color:var(--acc);margin-top:10px}
+h2{font-size:1.2rem;margin:34px 0 14px;padding-left:10px;border-left:4px solid var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card .lab{color:var(--mut);font-size:.85rem}
+.card .val{font-size:1.9rem;font-weight:700;margin:4px 0}
+.card .note{color:var(--mut);font-size:.8rem}
+.up{color:var(--red)}.down{color:var(--grn)}
+.bar-row{display:grid;grid-template-columns:110px 1fr 64px;align-items:center;gap:10px;margin:8px 0;font-size:.9rem}
+.bar-track{background:var(--card2);border-radius:6px;height:16px;overflow:hidden}
+.bar{height:100%;border-radius:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.panel p{margin:8px 0;color:#c9d4e3}
+ul{padding-left:1.2em}li{margin:6px 0;color:#c9d4e3}
+.chain{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.node{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:.9rem}
+.arrow{color:var(--acc);font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:600}
+.lights{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.light{border-radius:10px;padding:8px 12px;font-size:.88rem;border:1px solid var(--line);background:var(--card2)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:#c9d4e3;margin-top:8px;font-size:.93rem}
+.src{color:var(--mut);font-size:.78rem;margin-top:10px}
+footer{margin-top:40px;color:var(--mut);font-size:.85rem;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:560px){h1{font-size:1.4rem}.card .val{font-size:1.55rem}.bar-row{grid-template-columns:88px 1fr 56px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>總體經濟儀表板</h1>
+<p class="sub">台灣 × 美國：成長、通膨、利率與市場，一頁看懂現在站在哪裡。</p>
+<span class="badge">數據快照：2026-12-12</span>
+</header>
+
+<h2>🇹🇼 台灣</h2>
+<div class="grid">
+<div class="card"><div class="lab">2026 年 GDP 成長預測</div><div class="val">11.48%</div><div class="note">央行 2026 年 9 月預測；2027 年預測 5.82%</div></div>
+<div class="card"><div class="lab">CPI 年增率（2026/11）</div><div class="val">2.53%</div><div class="note">主計總處公布；央行 2026 年預測 2.03%</div></div>
+<div class="card"><div class="lab">央行重貼現率</div><div class="val">2.00%</div><div class="note">下次理監事會：2026-12-17</div></div>
+<div class="card"><div class="lab">加權指數（2026-12-11）</div><div class="val down">36,814</div><div class="note">單日跌 2,065 點（-5.31%），證交所收盤</div></div>
+</div>
+
+<div class="panel" style="margin-top:12px">
+<p><strong>怎麼讀台灣這組數字？</strong>成長預測被大幅上修，代表 AI 與半導體相關出口動能強勁；但 CPI 年增 2.53% 高於央行 2% 的關注線，通膨還沒完全降溫。成長熱、通膨黏，央行在 12/17 理監事會要在「打通膨」與「顧成長」之間拿捏，這是近期台股與匯率最關鍵的變數。</p>
+<p class="src">來源：中央銀行 2026 年 9 月經濟預測與利率決議、主計總處 CPI、臺灣證券交易所。</p>
+</div>
+
+<h2>景氣燈號是什麼？</h2>
+<div class="panel">
+<p>國發會每月公布「景氣對策信號」，把 9 項指標（股價、工業生產、出口、就業等）合成 9–45 分，再對應五種燈號，是台灣判斷景氣冷熱最常用的月頻指標，某種程度可當作 GDP 的每月代理變數。</p>
+<div class="lights">
+<span class="light"><span class="dot" style="background:#f85149"></span>紅燈 38–45 分：景氣過熱</span>
+<span class="light"><span class="dot" style="background:#db6d28"></span>黃紅燈 32–37 分：景氣趨熱</span>
+<span class="light"><span class="dot" style="background:#3fb950"></span>綠燈 23–31 分：景氣穩定</span>
+<span class="light"><span class="dot" style="background:#d29922"></span>黃藍燈 17–22 分：景氣趨弱</span>
+<span class="light"><span class="dot" style="background:#4cc2ff"></span>藍燈 9–16 分：景氣低迷</span>
+</div>
+<p class="src">來源：國家發展委員會景氣指標及燈號（data.gov.tw 資料集 6099）。本站第二版將自動串接最新燈號分數。</p>
+</div>
+
+<h2>🇺🇸 美國</h2>
+<div class="grid">
+<div class="card"><div class="lab">聯邦基金利率目標區間</div><div class="val">4.00–4.25%</div><div class="note">Fed 2026-12-09 升息 25bp（1bp = 0.01 個百分點）</div></div>
+<div class="card"><div class="lab">CPI 年增率（2026/11）</div><div class="val">3.7%</div><div class="note">核心 CPI 年增 2.9%（BLS）</div></div>
+<div class="card"><div class="lab">2027 年底利率點陣圖中位數</div><div class="val">4.6%</div><div class="note">Fed 官員預測中位數，顯示高利率維持更久</div></div>
+</div>
+
+<div class="panel" style="margin-top:12px">
+<p><strong>怎麼讀美國這組數字？</strong>通膨 3.7% 離 2% 目標還有一段距離，Fed 不但升息、點陣圖還暗示 2027 年底利率仍在 4.6% 附近——「更高、更久」（higher for longer）。美元與美債殖利率易強，對新興市場與台股資金面是逆風，這也是 12/11 台股大跌的背景之一。</p>
+<p class="src">來源：Federal Reserve 2026 年 12 月 FOMC 決議與經濟預測摘要（SEP）；美國勞工統計局（BLS）2026 年 11 月 CPI。</p>
+</div>
+
+<h2>成長與通膨對照</h2>
+<div class="panel">
+<div class="bar-row"><span>台灣 GDP 預測</span><div class="bar-track"><div class="bar" style="width:92%;background:var(--acc)"></div></div><span>11.48%</span></div>
+<div class="bar-row"><span>台灣 CPI</span><div class="bar-track"><div class="bar" style="width:20%;background:var(--yel)"></div></div><span>2.53%</span></div>
+<div class="bar-row"><span>美國 CPI</span><div class="bar-track"><div class="bar" style="width:30%;background:var(--org)"></div></div><span>3.7%</span></div>
+<div class="bar-row"><span>美國核心 CPI</span><div class="bar-track"><div class="bar" style="width:23%;background:var(--org)"></div></div><span>2.9%</span></div>
+<p class="src">台灣 GDP 為央行 2026 年全年預測（2026/9）；CPI 為 2026 年 11 月年增率。長條以 12.5% 為滿格縮放，僅供視覺對照。</p>
+</div>
+
+<h2>傳導鏈：數字怎麼影響你的錢包</h2>
+<div class="panel">
+<div class="chain">
+<span class="node">美國通膨黏著</span><span class="arrow">→</span>
+<span class="node">Fed 高利率更久</span><span class="arrow">→</span>
+<span class="node">美元／美債殖利率偏強</span><span class="arrow">→</span>
+<span class="node">外資調節台股</span><span class="arrow">→</span>
+<span class="node">台幣與股市波動</span>
+</div>
+<div class="chain">
+<span class="node">AI 需求強</span><span class="arrow">→</span>
+<span class="node">台灣出口與 GDP 上修</span><span class="arrow">→</span>
+<span class="node">企業獲利與薪資</span><span class="arrow">→</span>
+<span class="node">內需與房市支撐</span>
+</div>
+<p>兩條鏈方向相反：一條是外部資金逆風，一條是台灣基本面順風。接下來誰占上風，取決於美國通膨降溫速度與 AI 訂單能見度。</p>
+</div>
+
+<h2>目前市場熱門題材</h2>
+<div class="panel"><ul>
+<li><strong>AI 與半導體供應鏈</strong>：台灣成長預測上修的主引擎，也是台股權值集中風險所在。</li>
+<li><strong>Fed 路徑再定價</strong>：升息＋鷹派點陣圖後，市場重新估算 2027 年降息空間。</li>
+<li><strong>央行 12/17 理監事會</strong>：通膨高於 2% 下是否調整利率或信用管制。</li>
+<li><strong>台股高檔震盪</strong>：單日 -5.31% 後，融資與外資動向成為短線指標。</li>
+</ul></div>
+
+<h2>重要日期</h2>
+<div class="panel">
+<table>
+<tr><th>日期</th><th>事件</th><th>為什麼重要</th></tr>
+<tr><td>2026-12-17</td><td>台灣央行理監事會</td><td>重貼現率與信用管制是否調整</td></tr>
+<tr><td>每月上旬</td><td>台灣 CPI、出口統計</td><td>通膨與 AI 出口動能的最新證據</td></tr>
+<tr><td>每月下旬</td><td>國發會景氣燈號</td><td>景氣冷熱的月頻溫度計</td></tr>
+<tr><td>每月中旬</td><td>美國 CPI（BLS）</td><td>Fed 下一步的關鍵輸入</td></tr>
+<tr><td>每季</td><td>台灣 GDP、Fed 點陣圖（3/6/9/12 月）</td><td>成長與利率路徑的官方更新</td></tr>
+</table>
+<p class="src">日期以各機關公布行事曆為準；月度事件的確切公布日請查主計總處、國發會與 BLS 官網。</p>
+</div>
+
+<h2>風險與情境（2027）</h2>
+<div class="grid">
+<div class="card"><div class="lab">基準情境</div><p style="margin-top:6px">台灣成長放緩至 5.82%（央行預測），美國通膨緩降、利率高檔盤整，市場震盪但不衰退。</p></div>
+<div class="card"><div class="lab">上行情境</div><p style="margin-top:6px">美國通膨快速降溫、Fed 轉向，資金回流亞洲，台股與台幣同步走強。</p></div>
+<div class="card"><div class="lab">下行情境</div><p style="margin-top:6px">通膨再起或 AI 訂單下修，高利率與獲利修正夾擊，股市與匯率承壓。</p></div>
+</div>
+
+<h2>名詞解釋</h2>
+<details><summary>GDP 成長率</summary><p>國內生產毛額的年增率，衡量經濟體產出擴張速度。台灣官方 GDP 為季頻，央行與主計總處會公布全年預測並隨新資料修正。</p></details>
+<details><summary>CPI 與核心 CPI</summary><p>消費者物價指數年增率，衡量通膨。核心 CPI 剔除波動大的食物與能源，較能反映 underlying 通膨趨勢，央行通常更看重核心值與 2% 關注線的距離。</p></details>
+<details><summary>重貼現率</summary><p>台灣央行的政策利率，銀行向央行融通的成本基準，牽動市場利率、房貸與匯率。由每季理監事會決定。</p></details>
+<details><summary>點陣圖（Dot Plot）</summary><p>Fed 官員對未來聯邦基金利率的預測分布圖，中位數是市場最關注的「官方路徑」參考，但不是承諾。</p></details>
+<details><summary>景氣對策信號（景氣燈號）</summary><p>國發會合成 9 項指標的月頻景氣溫度計，9–45 分對應紅到藍五種燈號。</p></details>
+<details><summary>bp（基點）</summary><p>1bp = 0.01 個百分點。升息 25bp 就是利率調高 0.25 個百分點。</p></details>
+
+<footer>
+<p>數據快照日期：2026-12-12。來源：中央銀行、主計總處、國家發展委員會、臺灣證券交易所、Federal Reserve、BLS。預測值可能隨新資料修正。</p>
+<p style="margin-top:6px"><strong>免責聲明：</strong>本站內容僅供資訊參考與學習，不是投資建議。投資前請自行查證官方來源並評估風險。</p>
+</footer>
+</div>
+</body>
+</html>
